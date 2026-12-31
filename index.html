@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102636">
+  <meta name="description" content="A four-receipt field guide to paying, waiving and reducing transfer fees in TokenPocket. An offline practice tool, not a wallet.">
+  <meta property="og:title" content="Receipt Check · Is 20 enough to send 20?">
+  <meta property="og:image" content="https://animus3d.github.io/receipt-check/cards/01-solana.png">
+  <title>Receipt Check · A TokenPocket transfer field guide</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="desk.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong><span aria-hidden="true">✳</span> RECEIPT CHECK</strong>
+    <a href="#cards">Four cards ↓</a>
+  </header>
+  <main>
+    <section class="panel">
+      <article>
+        <div class="eyebrow">TokenPocket / Holiday field guide</div>
+        <h1>Is 20 enough<br>to send <em>20?</em></h1>
+        <p>That depends on the last line of the receipt. Practise with four made-up quotes. No wallet, signing or personal data.</p>
+        <nav aria-label="Practice receipts">
+          <button data-id="0" aria-pressed="true">01 · Solana</button>
+          <button data-id="1" aria-pressed="false">02 · Pay with</button>
+          <button data-id="2" aria-pressed="false">03 · Free?</button>
+          <button data-id="3" aria-pressed="false">04 · Subsidy</button>
+        </nav>
+        <h2 id="title">Same token, two costs</h2>
+        <p id="explain">In TokenPocket, choose Solana → Send → token. Enter the recipient and amount. Tap Network Fee → Payment Method and select a supported token. If USDT is offered, compare the amount due with your balance before confirming.</p>
+        <a id="source" href="https://www.tokenpocket.pro/en/blog/how-to-use-stablecoin-gas-payment-service">Official tutorial ↗</a>
+      </article>
+      <section class="slip" aria-label="Practice quote">
+        <small>EDITABLE EXAMPLE · NOT A LIVE FEE</small>
+        <h2 id="network">Solana · USDT</h2>
+        <p id="note">For transfers and fees in the same token only. Use your own quote, not this example.</p>
+        <form id="calculator">
+          <label>Send amount <input name="amount" inputmode="decimal" value="20.00" maxlength="17" autocomplete="off"></label>
+          <label>Balance <input name="balance" inputmode="decimal" value="20.00" maxlength="17" autocomplete="off"></label>
+          <label>Network fee <input name="fee" inputmode="decimal" value="0.08" maxlength="17" autocomplete="off"></label>
+          <label id="deduct" hidden>Deduction <input name="deduction" inputmode="decimal" value="0.00" maxlength="17" autocomplete="off"></label>
+          <label id="scenario" hidden><input name="toggle" type="checkbox"><span id="toggleText"></span></label>
+          <div class="result" aria-live="polite" aria-atomic="true">
+            <div id="net">Fee due: 0.08 USDT</div>
+            <b id="total">Total: 20.08 USDT</b>
+            <div id="hint">Short by 0.08 USDT. Pause and adjust.</div>
+          </div>
+          <button type="button" id="reset">Reset example ↺</button>
+        </form>
+        <noscript>Turn on JavaScript to edit receipts, or read the four illustrated cards below.</noscript>
+      </section>
+    </section>
+    <aside>
+      <strong>Before you confirm</strong>
+      <p>Check the full recipient address, matching network, token, amount, fee currency and final deduction. A fee in a different asset needs a separate balance. If anything is unclear, stop. Never share keys or recovery phrases.</p>
+    </aside>
+    <section id="cards">
+      <div class="eyebrow">Save for later / 4 illustrated receipts</div>
+      <h2>What does the fee line say?</h2>
+      <div class="grid">
+        <a href="cards/01-solana.png"><img src="cards/01-solana.png" width="1080" height="1350" alt="Solana: Send, choose token, enter recipient and amount, Network Fee, Payment Method. If USDT is offered, sending 20 with a hypothetical 0.08 USDT fee needs 20.08 USDT."></a>
+        <a href="cards/02-pay-with.png"><img src="cards/02-pay-with.png" width="1080" height="1350" alt="Check alternatives on Ethereum, BNB Chain, Base, Polygon, Arbitrum and TRON. On TRON open Transfer, Network Fee, Payment Method and review USDT if offered. Alternative does not mean free."></a>
+        <a href="cards/03-free.png"><img src="cards/03-free.png" width="1080" height="1350" loading="lazy" alt="Free examples: Ethereum EURC, BNB Chain USDT or USDC, Polygon USDT or DAI, Base EURC or USDC. Check quota and look for Gas-Free, Free or 0 for this transfer."></a>
+        <a href="cards/04-subsidy.png"><img src="cards/04-subsidy.png" width="1080" height="1350" loading="lazy" alt="TRON asset, Transfer, Subsidy, Claim once daily if eligible. Return, enter recipient and amount. A hypothetical 1 USDT fee less 0.65 subsidy leaves 0.35 due. Limited daily pool."></a>
+      </div>
+      <p><a href="receipt-check.mp4">Watch the 48-second silent cut ↗</a> · <a href="https://github.com/animus3d/receipt-check">Source &amp; references ↗</a></p>
+    </section>
+  </main>
+  <footer>Independent educational illustrations, not TokenPocket screenshots. Guide check: 31 Dec 2026. The official app’s current terms and quote take priority.</footer>
+</body>
+</html>
